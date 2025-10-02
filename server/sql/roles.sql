@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS roles;
+
+CREATE TABLE roles (
+    role_name UNIQUE VARCHAR(20) PRIMARY KEY
+)
